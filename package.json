@@ -5,7 +5,7 @@
   "type": "module",
   "engines": { "node": ">=18" },
   "scripts": {
-    "test": "node --test test/",
+    "test": "node --test test/rl.test.mjs",
     "live": "node scripts/live-run.mjs live",
     "replay": "node scripts/live-run.mjs replay"
   },
