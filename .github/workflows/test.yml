@@ -17,6 +17,6 @@ jobs:
         with:
           node-version: ${{ matrix.node-version }}
       - name: Run test battery (zero deps — no install step)
-        run: node --test test/rl.test.mjs
+        run: npm test
       - name: Verify the shipped live receipt chain
         run: node scripts/verify-chain.mjs
