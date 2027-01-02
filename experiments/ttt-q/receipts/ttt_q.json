@@ -1,0 +1,30 @@
+{
+  "body": {
+    "experiment": "ttt_q",
+    "protocol": {
+      "episodes": 2000,
+      "eval": 200,
+      "opponent": "random",
+      "alpha": 0.3
+    },
+    "trained": {
+      "wins": 160,
+      "losses": 24,
+      "draws": 16,
+      "n": 200
+    },
+    "eps0": {
+      "wins": 156,
+      "losses": 22,
+      "draws": 22,
+      "n": 200
+    },
+    "blank_wins": 90,
+    "q_size": 2345,
+    "verdict": {
+      "trained_beats_blank": true,
+      "eps0_stalls_vs_trained": true
+    }
+  },
+  "tip": "bcfcc3cb19fc788b1b77737b77d3cdbc24433f54fa9aa640c42fff3772232b8e"
+}
